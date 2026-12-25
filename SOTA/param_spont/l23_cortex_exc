@@ -52,7 +52,7 @@
         'weight_functions' : {  'f1' : {
                                          'component' : 'mozaik.connectors.vision.MapDependentModularConnectorFunction',
                                          'params' : {
-                                                        'sigma' : ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.weight_functions.f1.params.sigma'),
+                                                        'sigma' : 1.3,
                                                         'map_location' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_location'),                                            
                                                         'map_stretch' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_stretch'),                                            
                                                         'periodic' : True,
@@ -95,7 +95,7 @@
         'weight_functions' : {  'f1' : {
                                          'component' : 'mozaik.connectors.vision.MapDependentModularConnectorFunction',
                                          'params' : {
-                                                        'sigma' : ref('sheets.l4_cortex_exc.L4ExcL4InhConnection.weight_functions.f1.params.sigma'),
+                                                        'sigma' : ref('sheets.l23_cortex_exc.L23ExcL23ExcConnection.weight_functions.f1.params.sigma'),
                                                         'map_location' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_location'),                                            
                                                         'map_stretch' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_stretch'),                                            
                                                         'periodic' : True,
@@ -147,7 +147,7 @@
 				'f2' : {
                                          'component' : 'mozaik.connectors.vision.MapDependentModularConnectorFunction',
                                          'params' : {
-                                               	        'sigma' : ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.weight_functions.f1.params.sigma'),
+                                               	        'sigma' : ref('sheets.l23_cortex_exc.L23ExcL23ExcConnection.weight_functions.f1.params.sigma'),
                                                         'map_location' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_location'),                                            
                                                         'map_stretch' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_stretch'),                                            
                                                         'periodic' : True,
@@ -197,7 +197,7 @@
 				'f2' : {
                                          'component' : 'mozaik.connectors.vision.MapDependentModularConnectorFunction',
                                          'params' : {
-                                               	        'sigma' : ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.weight_functions.f1.params.sigma'),
+                                               	        'sigma' : ref('sheets.l23_cortex_exc.L23ExcL23ExcConnection.weight_functions.f1.params.sigma'),
                                                         'map_location' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_location'),                                            
                                                         'map_stretch' : ref('sheets.l4_cortex_exc.AfferentConnection.or_map_stretch'),                                            
                                                         'periodic' : True,

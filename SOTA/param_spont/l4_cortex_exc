@@ -54,9 +54,9 @@
                         },
         'weight_functions' : {                          
                                 'f1' : {
-                                         'component' : 'mozaik.connectors.vision.V1CorrelationBasedConnectivity',
+                                         'component' : 'push_pull_connectivity.V1CorrelationBasedConnectivityCorrected',
                                          'params' : {
-                                             	        'sigma' : 1.3,
+                                             	        'sigma' : 1.5,
                                                         'target_synapses' : 'excitatory',  
 	                                            }
                                        }, 
@@ -107,7 +107,7 @@
         'short_term_plasticity': ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.short_term_plasticity'),        
         'weight_functions' : {                          
                                 'f1' : {
-                                         'component' : 'mozaik.connectors.vision.V1CorrelationBasedConnectivity',
+                                         'component' : ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.weight_functions.f1.component'),
                                          'params' : {
                                              	        'sigma' : ref('sheets.l4_cortex_exc.L4ExcL4ExcConnection.weight_functions.f1.params.sigma'),
                                                         'target_synapses' : 'excitatory',  
